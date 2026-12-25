@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#06110e">
+<meta name="theme-color" content="#0a1238">
 <meta property="og:title" content="Osama Mustafa · Mobile &amp; Full-Stack Developer">
 <meta property="og:description" content="From first commit to five-star release. Mobile and full-stack developer: Kotlin Multiplatform, Flutter, Laravel, Node.js, NestJS and React, from the first client meeting to release.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://osama-41.github.io/">
 <meta property="og:image" content="https://osama-41.github.io/banner.png">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2306110e'/%3E%3Crect x='5' y='5' width='54' height='54' rx='13' fill='none' stroke='%2310b981' stroke-width='4'/%3E%3Ctext x='32' y='41' font-family='monospace' font-size='24' font-weight='700' fill='%2310b981' text-anchor='middle'%3EOM%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230a1238'/%3E%3Crect x='5' y='5' width='54' height='54' rx='13' fill='none' stroke='%236aa5ff' stroke-width='4'/%3E%3Ctext x='32' y='41' font-family='monospace' font-size='24' font-weight='700' fill='%236aa5ff' text-anchor='middle'%3EOM%3C/text%3E%3C/svg%3E">
 <style>body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
 <title>Osama Mustafa · Mobile &amp; Full-Stack Developer</title>
 <meta name="description" content="Osama Mustafa, Mobile &amp; Full-Stack Developer in Amman, Jordan. Builds Karmetta and OnBlock at Folowise. Kotlin Multiplatform, Flutter, Laravel, Node.js, NestJS, React, Spring Boot.">
@@ -18,12 +18,12 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-/* Layout: dark-first, forest-black ground with an emerald brand accent (shared with the LinkedIn banner). A git commit graph on the left fills as you scroll; each section is a "commit". Projects show which layers of the stack Osama built. */
+/* Layout: dark-first, navy ground with a blue accent plus coral, violet and teal (shared with the LinkedIn cover). A git commit graph on the left fills as you scroll; each section is a "commit". Projects show which layers of the stack Osama built. */
 :root{
-  --bg:#06110e; --bg-2:#0a1814; --surface:#0e211b; --line:#1a3329;
-  --fg:#e8f4ee; --muted:#9dbaad; --faint:#6a8a7d;
-  --accent:#10b981; --glow:#34d399; --accent-2:#5eead4; --ok:#34d399; --warn:#fbbf24;
-  --on-accent:#03120c;
+  --bg:#0a1238; --bg-2:#0e1846; --surface:#131f56; --line:#2a3878;
+  --fg:#f0f4ff; --muted:#b0bde4; --faint:#8493c6;
+  --accent:#6aa5ff; --glow:#8b5cf6; --accent-2:#c18bff; --hot:#ff8a6b; --ok:#3fe0c8; --warn:#ffc46b;
+  --on-accent:#071033; --gs:34%;
   --display:"Sora","Segoe UI",system-ui,sans-serif;
   --body:"DM Sans","Segoe UI",system-ui,sans-serif;
   --mono:"JetBrains Mono",ui-monospace,Consolas,monospace;
@@ -31,16 +31,16 @@
   color-scheme:dark;
 }
 @media (prefers-color-scheme: light){:root:not([data-theme="dark"]){
-  --bg:#f3f8f5; --bg-2:#e7f1ec; --surface:#ffffff; --line:#d2e3da;
-  --fg:#0a1f17; --muted:#43645a; --faint:#69887c;
-  --accent:#047857; --glow:#059669; --accent-2:#0f766e; --ok:#047857; --warn:#b45309;
-  --on-accent:#ffffff; color-scheme:light;
+  --bg:#f5f7ff; --bg-2:#e9eeff; --surface:#ffffff; --line:#d3dbf5;
+  --fg:#0c1a52; --muted:#47548a; --faint:#58649a;
+  --accent:#2456e6; --glow:#7b45f0; --accent-2:#6d3fe0; --hot:#c02a47; --ok:#0b7580; --warn:#a84f08;
+  --on-accent:#ffffff; --gs:14%; color-scheme:light;
 }}
 :root[data-theme="light"]{
-  --bg:#f3f8f5; --bg-2:#e7f1ec; --surface:#ffffff; --line:#d2e3da;
-  --fg:#0a1f17; --muted:#43645a; --faint:#69887c;
-  --accent:#047857; --glow:#059669; --accent-2:#0f766e; --ok:#047857; --warn:#b45309;
-  --on-accent:#ffffff; color-scheme:light;
+  --bg:#f5f7ff; --bg-2:#e9eeff; --surface:#ffffff; --line:#d3dbf5;
+  --fg:#0c1a52; --muted:#47548a; --faint:#58649a;
+  --accent:#2456e6; --glow:#7b45f0; --accent-2:#6d3fe0; --hot:#c02a47; --ok:#0b7580; --warn:#a84f08;
+  --on-accent:#ffffff; --gs:14%; color-scheme:light;
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:76px}
@@ -67,11 +67,11 @@ p{margin:0}
 @media (max-width:760px){.nav nav{display:none}.theme-btn{margin-left:auto}}
 
 /* Hero */
-.hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
+.hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line);background:radial-gradient(56% 90% at 84% 38%,color-mix(in srgb,var(--glow) var(--gs),transparent),transparent 75%),radial-gradient(46% 70% at 0% 0%,color-mix(in srgb,var(--accent) 26%,transparent),transparent 75%)}
 .hero::before{content:"";position:absolute;inset:0;background-image:radial-gradient(color-mix(in srgb,var(--muted) 22%,transparent) 1.1px,transparent 1.2px);background-size:26px 26px;-webkit-mask-image:radial-gradient(70% 80% at 75% 45%,#000 0%,transparent 75%);mask-image:radial-gradient(70% 80% at 75% 45%,#000 0%,transparent 75%);pointer-events:none}
 .hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:56px;align-items:center;padding-block:72px 64px}
 .hero h1{font-size:clamp(40px,6vw,68px);line-height:1.02;font-weight:800;margin-top:18px}
-.hero h1 em{font-style:normal;color:var(--accent)}
+.hero h1 em{font-style:normal;color:var(--hot)}
 .hero .lede{margin-top:22px;font-size:19px;color:var(--muted);max-width:56ch}
 .avail{display:inline-flex;align-items:center;gap:10px;font-family:var(--mono);font-size:13px;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:6px 14px 6px 10px;background:var(--bg-2)}
 .dot{width:8px;height:8px;border-radius:50%;background:var(--ok);box-shadow:0 0 0 4px color-mix(in srgb,var(--ok) 22%,transparent)}
@@ -147,7 +147,8 @@ section.sec{padding-block:96px 24px}
 .case .sum{color:var(--muted)}
 .layers{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin-top:6px}
 .layer{font-family:var(--mono);font-size:11.5px;text-align:center;padding:8px 4px;border-radius:9px;border:1px dashed var(--line);color:var(--faint)}
-.layer.on{border-style:solid;border-color:color-mix(in srgb,var(--accent) 55%,transparent);color:var(--accent);background:color-mix(in srgb,var(--accent) 9%,transparent)}
+.layer{--c:var(--accent)} .layer:nth-child(2){--c:var(--hot)} .layer:nth-child(3){--c:var(--accent-2)} .layer:nth-child(4){--c:var(--ok)}
+.layer.on{border-style:solid;border-color:color-mix(in srgb,var(--c) 55%,transparent);color:var(--c);background:color-mix(in srgb,var(--c) 9%,transparent)}
 .layers-cap{font-size:13px;color:var(--faint)}
 .chips{display:flex;flex-wrap:wrap;gap:6px}
 .chip{font-family:var(--mono);font-size:12px;padding:5px 9px;border-radius:7px;background:var(--bg-2);color:var(--muted);border:1px solid var(--line)}
@@ -198,7 +199,7 @@ section.sec{padding-block:96px 24px}
 .contact{margin-top:72px;border-top:1px solid var(--line);background:var(--bg-2)}
 .contact .wrap{padding-block:88px;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:48px;align-items:end}
 .contact h2{font-size:clamp(34px,5vw,56px);line-height:1.04;font-weight:800}
-.contact h2 em{font-style:normal;color:var(--accent)}
+.contact h2 em{font-style:normal;color:var(--hot)}
 .contact p{color:var(--muted);margin-top:16px;font-size:18px;max-width:52ch}
 .links{display:flex;flex-direction:column;gap:10px}
 .mail{display:flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:14px;padding:8px 8px 8px 16px;background:var(--surface);min-width:0}
@@ -210,7 +211,7 @@ footer{border-top:1px solid var(--line)}
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;padding-block:26px;font-size:14px;color:var(--faint)}
 
 /* ---------- Scroll experience ---------- */
-.hero h1 em{text-shadow:0 0 42px color-mix(in srgb,var(--glow) 35%,transparent)}
+.hero h1 em{text-shadow:0 0 42px color-mix(in srgb,var(--hot) 35%,transparent)}
 .progress{position:absolute;left:0;right:0;bottom:-1px;height:2px;background:var(--accent);transform-origin:left;transform:scaleX(var(--p,0));box-shadow:0 0 12px var(--glow)}
 /* Commit graph rail */
 .rail{position:fixed;z-index:4;top:140px;bottom:120px;left:max(16px,calc((100vw - var(--maxw)) / 2 - 64px));width:20px;display:none}
@@ -339,7 +340,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;
                 <div><span class="p">✓</span> <span class="k">flag</span> new-payouts → staging</div>
               </div>
               <div class="bar"><i></i></div>
-              <div class="tile row"><div><b>Ready to ship</b><small>Android · iOS · Web</small></div><span class="pill" style="margin-left:auto">Green</span></div>
+              <div class="tile row"><div><b>Ready to ship</b><small>Android · iOS · Web</small></div><span class="pill" style="margin-left:auto">Passed</span></div>
               <div class="cta">Promote to production</div>
             </div>
           </div>
@@ -565,7 +566,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;
         <h2>My toolkit</h2>
         <p>Everything I use to take a product from the first API call to a live release.</p>
       </div>
-      <div class="legend"><span class="chip core">Green</span> marks what I use every day.</div>
+      <div class="legend"><span class="chip core">Highlighted</span> marks what I use every day.</div>
       <div class="skills">
         <div class="sk">
           <div class="sk-top"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></svg></span><h3>Mobile</h3><span class="n">14</span></div>
